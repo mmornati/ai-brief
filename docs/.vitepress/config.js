@@ -6,6 +6,8 @@ export default defineConfig({
   lang: 'en-US',
   base: '/ai-brief/',
   head: [
+    // Page views, counted without cookies on the author's server (see public/hit.js).
+    ['script', { src: '/ai-brief/hit.js', defer: '' }],
     ['link', { rel: 'icon', href: '/ai-brief/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#8A2BE2' }],
   ],
